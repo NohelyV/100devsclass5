@@ -1,0 +1,20 @@
+*{
+    box-sizing: border-box;
+}
+
+header, footer{
+    height: 100px;
+    clear: both;
+    border: 3px solid black;
+}
+
+.full{
+    height: 500px;
+    width: 20%;
+    border: 3px solid black;
+    float: left;
+}
+
+.thick{
+    width: 40%;
+}

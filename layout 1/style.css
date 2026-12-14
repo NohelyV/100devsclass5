@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+}
+
+header, footer{
+    height: 100px;
+    clear: both;
+    border: 3px solid black;
+}
+
+.middle{
+    height: 250px;
+    float: left;
+    width: 33.3333%;
+    border: 3px solid black;
+}
+
+.bottom{
+    height: 350px;
+    float: left;
+    width: 50%;
+    border: 3px solid black;
+}
